@@ -1,6 +1,6 @@
 {
   "name": "arakmar-clamav",
-  "version": "3.1.0",
+  "version": "3.2.0",
   "author": "Yoann Laissus",
   "summary": "ClamAV scanner daemon, freshclam updater and milter",
   "license": "GPL-3.0-or-later",
@@ -18,7 +18,7 @@
     },
     {
       "name": "puppet/systemd",
-      "version_requirement": ">= 8.2.0 < 11.0.0"
+      "version_requirement": ">= 8.2.0 < 12.0.0"
     }
   ],
   "operatingsystem_support": [

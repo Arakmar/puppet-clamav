@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## Release 3.2.0
+
+**Features**
+
+* puppet/systemd 11.x is accepted.
+
 ## Release 3.1.0
 
 **Features**

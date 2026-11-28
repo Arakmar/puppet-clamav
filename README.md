@@ -43,10 +43,8 @@ the daemons check theirs before it is replaced.
 * OpenVox 8 or 9. Perforce Puppet 8 is no longer tested.
 * [puppetlabs/stdlib](https://forge.puppet.com/modules/puppetlabs/stdlib)
   9.x or 10.x, [puppet/systemd](https://forge.puppet.com/modules/puppet/systemd)
-  8.2 or later and, on the RedHat family,
+  8.2 to 11.x and, on the RedHat family,
   [puppet/epel](https://forge.puppet.com/modules/puppet/epel) 5.x or 6.x.
-  Their current releases (10.2.0 and 6.0.0) do not declare OpenVox 9 yet,
-  the module is tested on OpenVox 9 with them.
 * systemd. The packaged releases of ClamAV are:
 
   | Distribution          | ClamAV | Notes                                  |
